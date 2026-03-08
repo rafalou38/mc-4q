@@ -1,0 +1,7 @@
+{
+    "port": "/dev/ttyUSB0",
+    "configuration": "softdevice=s140v6,debug=l0,debug_output=serial",
+    "board": "adafruit:nrf52:feather52840",
+    "programmer": "nrfutil_boot",
+    "sketch": "mc-4q.ino"
+}
